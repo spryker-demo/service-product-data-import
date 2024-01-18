@@ -1,0 +1,7 @@
+abstract_sku,concrete_sku,price_type,store,currency,value_net,value_gross,price_data.volume_prices
+345-service,,DEFAULT,US,USD,20000,20000,
+345-service,,DEFAULT,US,CAD,20000,20000,
+345-service,,DEFAULT,US,MXN,20000,20000,
+,3451-service,DEFAULT,US,USD,20000,20000,
+,3451-service,DEFAULT,US,CAD,20000,20000,
+,3451-service,DEFAULT,US,MXN,20000,20000,

@@ -1,0 +1,2 @@
+shipment_method_key,name,carrier,taxSetName
+spryker_no_shipment,NoShipment,NoShipment,Tax Exempt

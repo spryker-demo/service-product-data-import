@@ -1,0 +1,5 @@
+abstract_sku,concrete_sku,price_type,store,currency,value_net,value_gross,price_data.volume_prices
+345-service,,DEFAULT,EU,EUR,20000,22000,
+345-service,,DEFAULT,EU,CHF,20000,22000,
+,3451-service,DEFAULT,EU,EUR,20000,22000,
+,3451-service,DEFAULT,EU,CHF,20000,22000,

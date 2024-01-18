@@ -1,0 +1,2 @@
+key,input_type,allow_input,is_multiple,values,key_translation.en_US,key_translation.de_DE,key_translation.es_ES,key_translation.fr_FR,value_translations.en_US,value_translations.de_DE,value_translations.es_ES,value_translations.fr_FR
+service_product,text,yes,no,"Yes, No",Service Product,Serviceprodukt,Producto de servicio,Produit de service,"Yes, No","Ja, Nein","Sí,No","Oui, Non"

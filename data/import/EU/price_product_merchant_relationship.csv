@@ -1,0 +1,5 @@
+merchant_relation_key,abstract_sku,concrete_sku,price_type,store,currency,price_net,price_gross
+mr-004,345-service,,DEFAULT,EU,EUR,20000,22000
+mr-004,345-service,,DEFAULT,EU,CHF,20000,22000
+mr-004,,3451-service,DEFAULT,EU,EUR,20000,22000
+mr-004,,3451-service,DEFAULT,EU,CHF,20000,22000
