@@ -1,2 +1,2 @@
 shipment_method_key,store,currency,value_net,value_gross
-spryker_no_shipment,DE,EUR,0,0
+spryker_service_shipment,DE,EUR,0,0
