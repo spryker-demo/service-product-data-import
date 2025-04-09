@@ -1,0 +1,3 @@
+# ServiceProductDataImport Changelog
+
+[Release Changelog](https://github.com/spryker-demo/service-product-data-import/releases)
